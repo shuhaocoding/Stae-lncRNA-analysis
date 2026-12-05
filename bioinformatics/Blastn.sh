@@ -1,5 +1,5 @@
 #!/bin/bash
-# Local blastn for finding homologous regions in the genome for a gene of interest
+# Local blastn to find homologous regions of a gene of interest
 cd ~/Desktop/'for blast'
 
 blastn -task blastn -query stae.fa -db dm6_masked_db \
