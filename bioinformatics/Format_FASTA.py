@@ -1,6 +1,6 @@
 """
  This script reads a FASTA file with sequences spanning multiple lines,
- merges these into single sequence lines for each entry, and writes the
+ merges them into a single line for each entry, and writes the
  result to a new FASTA file.
  """
 import os
