@@ -1,5 +1,5 @@
 '''
-This script is to identify genes corresponding to the subject sequences from BLAST
+This script identifies genes corresponding to the subject sequences from BLAST
 '''
 import os
 import pandas as pd
